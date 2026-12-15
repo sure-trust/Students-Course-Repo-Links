@@ -12,7 +12,7 @@
 
 <td style="border : 2px solid green;">shivashanmugam-1674</td> 
 
-<td style="border : 2px solid green;">https://github.com/sure-trust/SHIVA-SHANMUGAM-S-g17-es-and-iot</td> 
+<td style="border : 2px solid green;">https://github.com/sure-trust/shiva-shanmugam-s-vlsi-design-g4-26</td> 
 </tr>
 
 <tr style="border : 2px solid green;">
