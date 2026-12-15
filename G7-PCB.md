@@ -10,5 +10,5 @@ This is the readme file for student repository details for the instructors.
 <tr style="border: 2px solid green;">
 <td style="border: 2px solid green;">Simhadri Dharahaas</td>
 <td style="border: 2px solid green;">dharahaas23</td>
-<td style="border: 2px solid green;">https://github.com/sure-trust/pcb-design-stu-80cbdc</td>
+<td style="border: 2px solid green;">https://github.com/sure-trust/simhadri-dharahaas-pcb-design-g7-pcb</td>
 </tr>
