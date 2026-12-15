@@ -10,5 +10,5 @@ This is the readme file for student repository details for the instructors.
 <tr style="border: 2px solid green;">
 <td style="border: 2px solid green;">NABALA RAKESH RAJU</td>
 <td style="border: 2px solid green;">rakeshkshatriya2006-crypto</td>
-<td style="border: 2px solid green;">https://github.com/sure-trust/cloud-devops-stu-8edf73</td>
+<td style="border: 2px solid green;">https://github.com/sure-trust/nabala-rakesh-raju-cloud-devops-g8-cc</td>
 </tr>
