@@ -10,5 +10,5 @@ This is the readme file for student repository details for the instructors.
 <tr style="border: 2px solid green;">
 <td style="border: 2px solid green;">Shivangi Trivedi</td>
 <td style="border: 2px solid green;">shivangi-tech-31</td>
-<td style="border: 2px solid green;">https://github.com/sure-trust/cyber-security-stu-d8e47c</td>
+<td style="border: 2px solid green;">https://github.com/sure-trust/shivangi-trivedi-cyber-security-g17-cs</td>
 </tr>
