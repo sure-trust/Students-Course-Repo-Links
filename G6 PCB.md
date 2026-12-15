@@ -68,7 +68,7 @@
 
 <td style="border : 2px solid green;">nithish772</td> 
 
-<td style="border : 2px solid green;">https://github.com/sure-trust/NITHISHKUMAR-S-g6-pcb</td> 
+<td style="border : 2px solid green;">https://github.com/sure-trust/nithishkumar-s-vlsi-design-g4-26</td> 
 </tr>
 
 <tr style="border : 2px solid green;">
