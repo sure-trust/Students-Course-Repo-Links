@@ -28,7 +28,7 @@
 
 <td style="border : 2px solid green;">sek05</td> 
 
-<td style="border : 2px solid green;">https://github.com/sure-trust/CHANDRASEKHAR-BEHERA-g12-es</td> 
+<td style="border : 2px solid green;">https://github.com/sure-trust/chandra-sekhar-behera-vlsi-design-g4-26</td> 
 </tr>
 
 <tr style="border : 2px solid green;">
