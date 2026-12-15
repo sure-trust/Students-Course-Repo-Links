@@ -84,7 +84,7 @@
 
 <td style="border : 2px solid green;">hrushitarapure</td> 
 
-<td style="border : 2px solid green;">https://github.com/sure-trust/HRUSHIKESH-PANKAJ-TARAPURE-g3-salesforce</td> 
+<td style="border : 2px solid green;">https://github.com/sure-trust/hrushikesh-tarapure-salesforce-g3-sf</td> 
 </tr>
 
 <tr style="border : 2px solid green;">
