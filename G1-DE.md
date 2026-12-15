@@ -10,5 +10,5 @@ This is the readme file for student repository details for the instructors.
 <tr style="border: 2px solid green;">
 <td style="border: 2px solid green;">Nilesh Vyas</td>
 <td style="border: 2px solid green;">nileshvyas871</td>
-<td style="border: 2px solid green;">https://github.com/sure-trust/g1-de-stu-f07223</td>
+<td style="border: 2px solid green;">https://github.com/sure-trust/nilesh-vyas-g1-de</td>
 </tr>
