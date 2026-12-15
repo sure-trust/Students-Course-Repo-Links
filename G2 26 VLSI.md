@@ -276,7 +276,7 @@
 
 <td style="border : 2px solid green;">tufailpir774-oss</td> 
 
-<td style="border : 2px solid green;">https://github.com/sure-trust/PIR-TUFAIL-SALEEM-g2-26-vlsi</td> 
+<td style="border : 2px solid green;">https://github.com/sure-trust/pir-tufail-saleem-vlsi-design-g4-26</td> 
 </tr>
 
 <tr style="border : 2px solid green;">
